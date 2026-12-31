@@ -1,0 +1,3 @@
+plugins { id("com.android.application") }
+
+dependencies { implementation(project(":lib:transit")) }

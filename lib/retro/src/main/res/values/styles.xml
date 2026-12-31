@@ -1,0 +1,10 @@
+<resources>
+    <style name="Retro" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/retro_paper</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorEdgeEffect">@android:color/transparent</item>
+        <item name="android:defaultFocusHighlightEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <color name="retro_paper">#FFFFFF</color>
+</resources>
